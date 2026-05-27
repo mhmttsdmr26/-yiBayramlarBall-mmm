@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İyi Bayramlar Canımdan Çok Sevdiğim Sevgilim❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia, serif;
+}
+
+body{
+background:
+linear-gradient(180deg,#fff7f0,#ffeaea);
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+
+padding:40px 0;
+
+overflow-y:auto;
+overflow-x:hidden;
+}
+
+.container{
+width:90%;
+max-width:700px;
+text-align:center;
+width:90%;
+max-width:700px;
+margin:40px auto;
+}
+
+.card{
+background:white;
+padding:45px;
+border-radius:25px;
+box-shadow:0 20px 60px rgba(0,0,0,.08);
+opacity:0;
+transform:translateY(20px);
+transition:1s;
+display:none;
+}
+
+.card.show{
+display:block;
+opacity:1;
+transform:none;
+}
+
+h1{
+color:#c85c8e;
+margin-bottom:20px;
+}
+
+p{
+line-height:1.9;
+color:#444;
+margin:18px 0;
+}
+
+button{
+margin-top:20px;
+border:none;
+padding:14px 30px;
+border-radius:40px;
+background:#ff8fab;
+color:white;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.list{
+text-align:left;
+margin-top:20px;
+}
+
+.list li{
+margin:10px 0;
+}
+
+.heart{
+position:fixed;
+font-size:18px;
+animation:fall 6s linear infinite;
+opacity:.5;
+}
+
+@keyframes fall{
+from{
+transform:translateY(-100px);
+}
+to{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<audio
+id="music"
+src="Yüzyüzeyken Konuşuruz - Kaş II.mp3"
+autoplay>
+
+</audio>
+
+<button
+id="musicBtn"
+onclick="toggleMusic()">
+
+Olan oldu belli ki ıslanacağız :) ❤️
+
+</button>
+<style>#musicBtn{
+
+position:fixed;
+
+top:25px;
+
+right:25px;
+
+border:none;
+
+padding:14px 22px;
+
+border-radius:999px;
+
+background:
+linear-gradient(
+135deg,
+#ff7ea5,
+#ff5d92
+);
+
+color:white;
+
+font-size:15px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+box-shadow:
+0 12px 35px
+rgba(255,90,150,.4);
+
+transition:.3s;
+
+z-index:999;
+
+animation:
+pulse 2s infinite;
+
+}
+
+#musicBtn:hover{
+
+transform:
+scale(1.06);
+
+}
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:
+0 0 0 0
+rgba(255,90,150,.5);
+
+}
+
+70%{
+
+box-shadow:
+0 0 0 18px
+rgba(255,90,150,0);
+
+}
+
+100%{
+
+box-shadow:
+0 0 0 0
+rgba(255,90,150,0);
+
+}
+
+}
+
+.paused{
+
+opacity:.7;
+
+animation:none;
+
+}</style>
+
+<div class="container">
+
+<div id="welcome" class="card show">
+
+<h1>❤️İyi Bayramlar Benim Minik Bebeğim❤️</h1>
+
+<p>
+Sana küçük bir şey hazırladım.
+Açmadan önce sadece şunu bil:
+Bu bayram belki beraber olamadık ama gün gelecek bütün bayramlarda kolumda sen olacaksın. Gün gelecek uzak mesafe ilişkisi ne unutacağız. Gün gelecek sana sarılmadan uyumayacağım. Ama ne olursa olsun sana olan sevgim ebedi olacak. Her zaman artacak. Seni çok ama çok seviyorum her şeyim❤️
+</p>
+<br>
+
+<button class="love-btn" onclick="openLetter()">
+
+<span>💌</span>
+
+Tıkla Ballımmm
+
+</button>
+<style>.love-btn{
+
+margin-top:30px;
+
+padding:18px 40px;
+
+border:none;
+
+border-radius:999px;
+
+background:
+linear-gradient(
+135deg,
+#ff7aa2,
+#ff4f8a
+);
+
+color:white;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+position:relative;
+
+overflow:hidden;
+
+transition:.35s;
+
+box-shadow:
+0 10px 35px
+rgba(255,80,140,.35);
+
+}
+
+.love-btn:hover{
+
+transform:
+translateY(-4px)
+scale(1.04);
+
+box-shadow:
+0 20px 45px
+rgba(255,80,140,.5);
+
+}
+
+.love-btn:active{
+
+transform:
+scale(.97);
+
+}
+
+.love-btn span{
+
+margin-right:10px;
+
+display:inline-block;
+
+animation:
+beat 1.3s infinite;
+
+}
+
+@keyframes beat{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.3);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.love-btn::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:60%;
+
+height:100%;
+
+background:
+linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.45),
+transparent
+);
+
+transform:skewX(-20deg);
+
+}
+
+.love-btn:hover::after{
+
+left:140%;
+
+transition:1s;
+
+}</style>
+
+</div>
+
+
+<div id="letter" class="card">
+
+<h1>Bayram Mektubunnn💌</h1>
+
+<p>
+Günaydın benim canım SEVGİLİMMM
+</p>
+
+<p>
+Bayramın mübarek olsun olsun güzelimmm. İnşallah musmutlu bi bayram geçirirsin. Her dakika her saniye kalbimde olacaksın. Birbirimizin yanında olmadığımız için üzülme. Ben nereye gidersem gideyim sen benim kalbimde benimle beraber geliyorsun. Seni çok özledim. Öpmeyi, sarılmayı, o mis kokunu, gözlerini, gülüşünü, yanaklarını, dudaklarını, kaşını her şeyini o kadar çok özledim ki. Ben uzak mesafeye düşünce seni özleyince sana ne kadar aşık olduğumu şimdi tekrar anladım. Ve bu bana sanki tekrardan aşık oluyormuşum gibi hissettirdi. Sanki seninle yeni tanışıyorum ve yeni aşık oluyormuşum gibi hissettim. Seni düşününce heyecanlandım. Sarıldığımdaki o huzura heyecanlandım. Uyurken uyanırken yanımda hep sana sarıldığımı hayal ettim. Seni çok özledim. Ben artık evimi özledim. Huzurumu özledim. Küçücük bi şehir ama o şehri bana ev yapanı özledim.
+</p>
+
+<p>
+Seninle geçen zamanların en sevdiğim tarafı,
+çok büyük anlar değil…
+Sakince gözlerinin içine bakıp dalıp gittiğim anlar, huzurdan uykumun geldiği anlar, gülüşüne bile güldüğüm anlar, yanında asla yargılanmayacağımı bildiğim anlar, o güzel tatlı gülüşünü duyduğum anlar, ah o anlar var ya işte benim aslın bayramım o anlar. Ben bi şey diyim mi? Ben senin her özelliğine aşığım. Seni sen yapan her özelliğine. Sinirlenmene, trip atmana, kıskandığına dilinin dönmesine :D, beni sinir etme çabalarına, birisine sinir olduğunda gelip ilk bana anlatmana, bana bu zamana kadar yaptığın bütün yemeklere (o lahmacun neydi be öyle😋​), bana benden iyi gözlemlemene, gönlünü almaya çalıştığım zamanalaristemsiz emoji yağmuruna tuttuğumu fark etmene, gözlem yeteneğin ile beni korkutmaya çalışmana😅, zor zamanlarımda yanımda olmana, gelip bana çözüm mü? destek mi? diye soruşuna🙃​, şarkı söylemene, esprilerine Ben senin hiç bi özelliğine iyi kötü demem. Hatta bi şeylere sinirlendiğinde tahamülünün azalmasına bile aşığım. Ben seni sen yapan her özelliğine aşığım. 
+</p>
+
+<br>
+
+<div class="list">
+
+<p>Sende en sevdiğim şeyler:</p>
+
+<ul>
+<li>Gülüşün</li>
+<li>Kahkahaların</li>
+<li>Tatlı bebek gibi bakışların🙃​</li>
+<li>Bi çocuk gibi saf iyi kalbin</li>
+<li>Esnaflara bile güzel bi söz söylemeden yanlarından ayrılmayışın</li>
+<li>Damak zevkin😋​</li>
+<li>Yanakların</li>
+<li>Gözlerin</li>
+<li>Saçların</li>
+<li>Kolların</li>
+<li>Bana olan sabrın</li>
+<li>Anlayışın</li>
+<li>Sevgin</li>
+<li>O tatlı güzel sözlerin</li>
+<li>Alttan alttan yürüdüğün o sözlerin:D</li>
+<li>Ben bu listeyi uzattıkça uzattırım ama sen bana bana neden aşıksın diye sorarsan hiç biri cevabı olamaz. Ben sana aşığım❤️</li>
+
+</ul>
+
+</div>
+
+<br>
+<p>
+İyi ki hayatımdasın,
+<br>
+İyi benim seviglimsin,
+<br>
+İyi ki o mesajı atmışım,
+<br>
+İyi ki o mesaja cevap vermişisin
+<br>
+İyi ki iyikimsin 
+<br>
+İyi bayramlar ❤️
+<br>
+</p>
+
+<p>
+— Memodan Ballı Eloşuma
+</p>
+<h1>Seni aşkımıza inandırma çabalarımdan sonraki fotoğraflarımız ;)</h1>
+
+<div class="gallery-grid">
+
+<img src="1.jpeg">
+<img src="2.jpeg">
+<img src="3.jpeg">
+<img src="3.2.jpeg">
+<img src="4.jpeg">
+<img src="5.jpeg">
+<img src="5.2.jpeg">
+<img src="6.jpeg">
+<img src="7.jpeg">
+<img src="8.jpeg">
+<img src="9.jpeg">
+<img src="10.jpeg">
+<img src="11.jpeg">
+<img src="12.jpeg">
+<img src="13.jpeg">
+
+</div>
+
+
+<h1>Bakmaya doyamadığım fotoğraflarından bi kaçı :)</h1>
+
+<p>Fotoğraflara tıkla😚​</p>
+
+
+<div class="gallery-grid">
+
+<div class="photo">
+<img src="E1.jpeg" data-note="Şu tatlılığıa nasıl erimeyeyim, nasıl aşık olmayayım">
+</div>
+
+<div class="photo">
+<img src="E2.jpeg" data-note="Benim dünyamı aydınlatan güneşim sensin">
+</div>
+
+<div class="photo">
+<img src="E3.jpeg" data-note="Bir insan, başka bir insanın yanında nasıl da uykusu gelirmiş seninleyken anladım">
+</div>
+
+<div class="photo">
+<img src="E4.jpeg" data-note="Bazı insanlar hayata gelir, bazıları hayata anlam olur sen ikincisisin">
+</div>
+
+<div class="photo">
+<img src="E5.jpeg" data-note="İzin ver saatlerce gözlerini izleyeyim">
+</div>
+
+<div class="photo">
+<img src="E6.jpeg" data-note="Ben kalpten gideyim diye çekilmiş en güzel fotoğraf :)">
+</div>
+
+<div class="photo">
+<img src="E7.jpeg" data-note="Beni nasıl kendine daha fazla aşık edeceğini o kadar iyi biliyorsun ki">
+</div>
+
+<div class="photo">
+<img src="E8.jpeg" data-note="Yanakların ben ölene kadar hep avucumun içinde olsun">
+</div>
+
+<div class="photo">
+<img src="E9.jpeg" data-note="Benim evim sensin">
+</div>
+
+</div>
+
+<style>.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.7);
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.popup-content{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+max-width:400px;
+animation:pop .3s ease;
+}
+
+.popup-content img{
+width:100%;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.popup-content p{
+color:#333;
+margin-bottom:15px;
+}
+
+@keyframes pop{
+from{transform:scale(.7);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}</style>
+
+<style>
+
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+
+gap:15px;
+
+margin:20px 0;
+
+}
+
+.gallery-grid img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+box-shadow:
+0 12px 35px
+rgba(0,0,0,.12);
+
+transition:.3s;
+
+cursor:pointer;
+
+}
+
+/* hover efekti */
+.gallery-grid img:hover{
+
+transform:
+scale(1.05);
+
+
+}</style>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+document.querySelectorAll(".photo img").forEach(img=>{
+img.addEventListener("click",()=>{
+
+document.getElementById("popupBox").style.display="flex";
+
+document.getElementById("popupImg").style.display = "none";
+
+document.getElementById("popupText").innerText =
+img.getAttribute("data-note");
+
+});
+});
+
+function closePopup(){
+document.getElementById("popupBox").style.display="none";
+}
+
+function openLetter(){
+document.getElementById("welcome").style.display="none";
+
+let letter=document.getElementById("letter");
+
+letter.style.display="block";
+
+setTimeout(()=>{
+letter.classList.add("show");
+},100);
+
+createHearts();
+}
+
+function createHearts(){
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(14+Math.random()*20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+},300);
+
+}
+
+function toggleMusic(){
+
+const music=
+document
+.getElementById(
+"music"
+);
+
+const btn=
+document
+.getElementById(
+"musicBtn"
+);
+
+if(music.paused){
+
+music.play();
+
+btn.classList.remove(
+"paused"
+);
+
+btn.innerHTML=
+"Olan oldu belli ki ıslanacağız :) ❤️";
+
+}else{
+
+music.pause();
+
+btn.classList.add(
+"paused"
+);
+
+btn.innerHTML=
+"▶️ Devam Et";
+
+}
+
+}
+
+</script>
+
+</body>
+
+<div id="popupBox" class="popup">
+
+<div class="popup-content">
+
+<img id="popupImg">
+
+<p id="popupText"></p>
+
+<button onclick="closePopup()">Kapat ❤️</button>
+
+</div>
+
+</div>
+
+</html>
